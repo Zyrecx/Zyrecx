@@ -5,4 +5,4 @@
   </picture>
 </a>
 
-[zyrecx.pages.dev](https://zyrecx.pages.dev) · zyrecx@proton.me
+zyrecx@proton.me
